@@ -1,0 +1,158 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+const pageTitle = "Gran Canaria 60m² - Casa Container Amplia | Econtainer Canarias";
+const description = "Descubre el modelo Gran Canaria de 60m², espacios versátiles con diseño moderno y amplias estancias.";
+---
+
+<Layout title={pageTitle}>
+	<main>
+		<Navbar />
+
+		<!-- Hero Section -->
+		<section class="pt-24 pb-12 bg-gray-50">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<div class="text-center mb-8">
+					<h1 class="text-4xl font-bold text-gray-900 mb-4">Gran Canaria <span class="text-brand-gold">60m²</span></h1>
+					<p class="text-xl text-gray-600 max-w-2xl mx-auto">{description}</p>
+				</div>
+
+				<!-- Main Image -->
+				<div class="mb-8">
+					<img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=400&fit=crop&crop=center" alt="Modelo Gran Canaria 60m²" class="w-full h-96 object-cover rounded-lg shadow-lg">
+				</div>
+
+				<!-- Price and CTA -->
+				<div class="bg-white p-6 rounded-lg shadow-md max-w-md mx-auto text-center">
+					<div class="text-3xl font-bold text-brand-gold mb-4">Desde 58.500€</div>
+					<div class="space-y-3">
+						<a href="#contacto" class="block w-full bg-brand-gold text-white py-3 px-6 rounded-lg font-semibold hover:bg-brand-blue transition-colors">
+							Solicitar Presupuesto
+						</a>
+						<a href="/catalogo.pdf" class="block w-full border-2 border-brand-gold text-brand-gold py-3 px-6 rounded-lg font-semibold hover:bg-brand-gold hover:text-white transition-colors">
+							Descargar Catálogo
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Description -->
+		<section class="py-12">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+					<div>
+						<h2 class="text-3xl font-bold text-gray-900 mb-6">Espacios Versátiles</h2>
+						<p class="text-gray-600 mb-6 leading-relaxed">
+							El modelo Gran Canaria ofrece 60m² de espacio flexible y moderno. Compuesto por dos contenedores de 12 metros cada uno, proporciona amplias estancias que se adaptan a diferentes estilos de vida y necesidades familiares.
+						</p>
+						<p class="text-gray-600 leading-relaxed">
+							Su diseño modular permite configuraciones personalizables, desde espacios abiertos hasta distribuciones más tradicionales.
+						</p>
+					</div>
+					<div>
+						<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop&crop=center" alt="Interior del modelo Gran Canaria" class="w-full h-80 object-cover rounded-lg shadow-lg">
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Characteristics -->
+		<section class="py-12 bg-gray-50">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Características</h2>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+					<div class="bg-white p-6 rounded-lg shadow-md">
+						<div class="text-center">
+							<div class="text-4xl mb-4">📦</div>
+							<h3 class="text-xl font-semibold mb-3">2 Contenedores de 12m</h3>
+							<p class="text-gray-600">Configuración modular flexible</p>
+						</div>
+					</div>
+
+					<div class="bg-white p-6 rounded-lg shadow-md">
+						<div class="text-center">
+							<div class="text-4xl mb-4">🏠</div>
+							<h3 class="text-xl font-semibold mb-3">60 m² de superficie</h3>
+							<p class="text-gray-600">Espacio amplio y versátil</p>
+						</div>
+					</div>
+
+					<div class="bg-white p-6 rounded-lg shadow-md">
+						<div class="text-center">
+							<div class="text-4xl mb-4">🏢</div>
+							<h3 class="text-xl font-semibold mb-3">1 planta</h3>
+							<p class="text-gray-600">Distribución abierta</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Distribution -->
+				<div class="bg-white p-8 rounded-lg shadow-md">
+					<h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Distribución</h3>
+					<div class="grid grid-cols-1 md:grid-cols-5 gap-6 text-center">
+						<div>
+							<div class="text-3xl mb-2">🍳</div>
+							<div class="font-semibold">1 cocina</div>
+							<div class="text-sm text-gray-600">Amplia</div>
+						</div>
+						<div>
+							<div class="text-3xl mb-2">🛋️</div>
+							<div class="font-semibold">Salón-Comedor</div>
+							<div class="text-sm text-gray-600">Espacioso</div>
+						</div>
+						<div>
+							<div class="text-3xl mb-2">🛏️</div>
+							<div class="font-semibold">2 habitaciones</div>
+							<div class="text-sm text-gray-600">Cómodas</div>
+						</div>
+						<div>
+							<div class="text-3xl mb-2">🚿</div>
+							<div class="font-semibold">1 baño</div>
+							<div class="text-sm text-gray-600">Completo</div>
+						</div>
+						<div>
+							<div class="text-3xl mb-2">🪑</div>
+							<div class="font-semibold">Terraza</div>
+							<div class="text-sm text-gray-600">Exterior</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Gallery -->
+		<section class="py-12">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Galería de Imágenes</h2>
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+					<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop&crop=center" alt="Vista exterior Gran Canaria" class="w-full h-64 object-cover rounded-lg shadow-md">
+					<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop&crop=center" alt="Interior Gran Canaria" class="w-full h-64 object-cover rounded-lg shadow-md">
+					<img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?w=400&h=300&fit=crop&crop=center" alt="Detalles Gran Canaria" class="w-full h-64 object-cover rounded-lg shadow-md">
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact CTA -->
+		<section id="contacto" class="py-12 bg-brand-gold">
+			<div class="max-w-screen-xl px-4 mx-auto text-center">
+				<h2 class="text-3xl font-bold text-white mb-6">¿Interesado en el Modelo Gran Canaria?</h2>
+				<p class="text-xl text-yellow-100 mb-8 max-w-2xl mx-auto">
+					Contacta con nosotros para obtener más información y solicitar tu presupuesto personalizado.
+				</p>
+				<div class="space-y-4">
+					<div class="text-white">
+						<p class="text-lg">📞 <strong>670 931 561</strong></p>
+						<p class="text-lg">📧 info@econtainer-canarias.com</p>
+					</div>
+					<a href="tel:670931561" class="inline-block bg-white text-brand-gold py-3 px-8 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+						Llamar Ahora
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+</Layout>

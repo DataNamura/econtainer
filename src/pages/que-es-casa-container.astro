@@ -1,0 +1,319 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import WhatsAppButton from '../components/WhatsAppButton.astro';
+
+const pageTitle = "Qué es una Casa Container - Econtainer Canarias";
+const pageDescription = "Descubre qué son las casas container, sus ventajas, proceso de construcción y por qué son la opción perfecta para viviendas sostenibles en Canarias.";
+---
+
+<Layout title={pageTitle}>
+	<main>
+		<Navbar />
+
+		<!-- Hero Section -->
+		<section class="relative pt-24 md:pt-28 min-h-screen flex items-center">
+			<!-- Background Image -->
+			<div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('/casa1.jpg');"></div>
+			<!-- Overlay -->
+			<div class="absolute inset-0 bg-black bg-opacity-60"></div>
+			<div class="relative z-20 max-w-screen-xl px-4 py-8 mx-auto lg:py-16 w-full">
+				<div class="text-center lg:text-left lg:max-w-2xl">
+					<h1 class="mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-6xl text-white">
+						¿Qué es una Casa Container?
+					</h1>
+					<p class="mb-6 font-light text-gray-200 lg:mb-8 md:text-lg lg:text-xl">
+						Las casas container son estructuras habitables construidas a partir de contenedores marítimos reciclados.
+						Una solución innovadora, sostenible y económica para tu hogar.
+					</p>
+					<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+						<a href="#ventajas" class="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-white rounded-lg bg-brand-gold hover:bg-yellow-500 transition-colors duration-300">
+							Descubrir Ventajas
+							<svg class="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20">
+								<path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+							</svg>
+						</a>
+						<a href="#contacto" class="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 bg-white border border-white rounded-lg hover:bg-gray-100 transition-colors duration-300">
+							Solicitar Información
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ¿Qué son las casas container? -->
+		<section class="py-16 bg-white">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+					<div>
+						<h2 class="text-3xl font-bold text-gray-900 mb-6">¿Qué son las Casas Container?</h2>
+						<p class="text-gray-600 mb-6 leading-relaxed">
+							Las casas container son viviendas construidas utilizando contenedores marítimos reciclados como base estructural.
+							Estos contenedores, originalmente diseñados para el transporte de mercancías, se transforman en espacios habitables
+							funcionales y estéticos.
+						</p>
+						<p class="text-gray-600 mb-6 leading-relaxed">
+							Cada contenedor tiene unas dimensiones estándar de 6 metros de largo, 2.4 metros de ancho y 2.6 metros de alto,
+							lo que proporciona aproximadamente 14-15 metros cuadrados de espacio útil por contenedor.
+						</p>
+					</div>
+					<div class="relative">
+						<img
+							src="/casa1.jpg"
+							alt="Casa container moderna"
+							class="w-full h-96 object-cover rounded-2xl shadow-2xl"
+						/>
+						<div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl">
+							<div class="flex items-center space-x-3">
+								<div class="w-10 h-10 bg-brand-gold rounded-lg flex items-center justify-center">
+									<i class="fas fa-recycle text-white"></i>
+								</div>
+								<div>
+									<div class="text-sm font-bold text-gray-900">100% Reciclable</div>
+									<div class="text-xs text-gray-600">Material sostenible</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Ventajas -->
+		<section id="ventajas" class="py-16 bg-gray-50">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<div class="text-center mb-12">
+					<h2 class="text-3xl font-bold text-gray-900 mb-4">Ventajas de las Casas Container</h2>
+					<p class="text-lg text-gray-600 max-w-2xl mx-auto">
+						Descubre por qué las casas container son la opción perfecta para tu hogar sostenible
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<!-- Económicas -->
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-xl flex items-center justify-center mb-4">
+							<i class="fas fa-euro-sign text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Económicas</h3>
+						<p class="text-gray-600">
+							Ahorra hasta un 40% en comparación con la construcción tradicional.
+							Precios competitivos y financiación disponible.
+						</p>
+					</div>
+
+					<!-- Rápidas -->
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-xl flex items-center justify-center mb-4">
+							<i class="fas fa-bolt text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Rápidas de Construir</h3>
+						<p class="text-gray-600">
+							Construcción en semanas en lugar de meses. Proceso industrializado
+							y optimizado para máxima eficiencia.
+						</p>
+					</div>
+
+					<!-- Sostenibles -->
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-xl flex items-center justify-center mb-4">
+							<i class="fas fa-leaf text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Sostenibles</h3>
+						<p class="text-gray-600">
+							Reutilización de materiales existentes. Reducción del impacto ambiental
+							y huella de carbono significativamente menor.
+						</p>
+					</div>
+
+					<!-- Resistentes -->
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-xl flex items-center justify-center mb-4">
+							<i class="fas fa-shield-alt text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Altamente Resistentes</h3>
+						<p class="text-gray-600">
+							Acero galvanizado resistente a la corrosión, humedad y condiciones climáticas extremas.
+							Durabilidad garantizada.
+						</p>
+					</div>
+
+					<!-- Personalizables -->
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-xl flex items-center justify-center mb-4">
+							<i class="fas fa-palette text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Totalmente Personalizables</h3>
+						<p class="text-gray-600">
+							Diseños únicos adaptados a tus necesidades. Libertad total en acabados,
+							distribución y estilo arquitectónico.
+						</p>
+					</div>
+
+					<!-- Móviles -->
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-xl flex items-center justify-center mb-4">
+							<i class="fas fa-truck-moving text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Móviles y Reubicables</h3>
+						<p class="text-gray-600">
+							Pueden trasladarse fácilmente si cambias de ubicación.
+							Perfectas para terrenos en alquiler o proyectos temporales.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Proceso de Construcción -->
+		<section class="py-16 bg-white">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<div class="text-center mb-12">
+					<h2 class="text-3xl font-bold text-gray-900 mb-4">Proceso de Construcción</h2>
+					<p class="text-lg text-gray-600 max-w-2xl mx-auto">
+						Descubre cómo transformamos un contenedor en tu hogar perfecto
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+					<div class="text-center">
+						<div class="w-16 h-16 bg-brand-gold rounded-full flex items-center justify-center mx-auto mb-4">
+							<span class="text-white font-bold text-xl">1</span>
+						</div>
+						<h3 class="text-lg font-semibold mb-3">Selección del Contenedor</h3>
+						<p class="text-gray-600 text-sm">
+							Elegimos contenedores certificados de alta calidad, inspeccionados y preparados para su transformación.
+						</p>
+					</div>
+
+					<div class="text-center">
+						<div class="w-16 h-16 bg-brand-gold rounded-full flex items-center justify-center mx-auto mb-4">
+							<span class="text-white font-bold text-xl">2</span>
+						</div>
+						<h3 class="text-lg font-semibold mb-3">Preparación y Corte</h3>
+						<p class="text-gray-600 text-sm">
+							Cortamos aberturas para ventanas y puertas, reforzamos la estructura y preparamos el aislamiento.
+						</p>
+					</div>
+
+					<div class="text-center">
+						<div class="w-16 h-16 bg-brand-gold rounded-full flex items-center justify-center mx-auto mb-4">
+							<span class="text-white font-bold text-xl">3</span>
+						</div>
+						<h3 class="text-lg font-semibold mb-3">Instalaciones</h3>
+						<p class="text-gray-600 text-sm">
+							Instalamos sistemas eléctricos, fontanería, aislamiento térmico y acústico según normativas vigentes.
+						</p>
+					</div>
+
+					<div class="text-center">
+						<div class="w-16 h-16 bg-brand-gold rounded-full flex items-center justify-center mx-auto mb-4">
+							<span class="text-white font-bold text-xl">4</span>
+						</div>
+						<h3 class="text-lg font-semibold mb-3">Acabados y Diseño</h3>
+						<p class="text-gray-600 text-sm">
+							Aplicamos acabados interiores y exteriores, muebles a medida y elementos decorativos personalizados.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Usos Comunes -->
+		<section class="py-16 bg-gray-50">
+			<div class="max-w-screen-xl px-4 mx-auto">
+				<div class="text-center mb-12">
+					<h2 class="text-3xl font-bold text-gray-900 mb-4">Usos Comunes de las Casas Container</h2>
+					<p class="text-lg text-gray-600 max-w-2xl mx-auto">
+						Las casas container son versátiles y se adaptan a múltiples necesidades
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-lg flex items-center justify-center mb-4">
+							<i class="fas fa-warehouse text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Almacenamiento</h3>
+						<p class="text-gray-600">
+							Soluciones de almacenamiento eficientes y seguras con nuestros contenedores modulares.
+						</p>
+					</div>
+
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-lg flex items-center justify-center mb-4">
+							<i class="fas fa-truck text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Transporte</h3>
+						<p class="text-gray-600">
+							Contenedores diseñados para un transporte seguro y eficiente de mercancías.
+						</p>
+					</div>
+
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-lg flex items-center justify-center mb-4">
+							<i class="fas fa-tools text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Construcción Modular</h3>
+						<p class="text-gray-600">
+							Proyectos de construcción modular sostenibles y de alta calidad.
+						</p>
+					</div>
+
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-lg flex items-center justify-center mb-4">
+							<i class="fas fa-home text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Uso Residencial</h3>
+						<p class="text-gray-600">
+							Viviendas sostenibles y modernas construidas con contenedores modulares.
+						</p>
+					</div>
+
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-lg flex items-center justify-center mb-4">
+							<i class="fas fa-store text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Uso Comercial</h3>
+						<p class="text-gray-600">
+							Espacios comerciales funcionales y sostenibles para tu negocio.
+						</p>
+					</div>
+
+					<div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+						<div class="w-12 h-12 bg-brand-gold rounded-lg flex items-center justify-center mb-4">
+							<i class="fas fa-industry text-white text-xl"></i>
+						</div>
+						<h3 class="text-xl font-semibold mb-3">Uso Industrial</h3>
+						<p class="text-gray-600">
+							Soluciones industriales robustas y eficientes con nuestros contenedores.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA Final -->
+		<section class="py-16 bg-gradient-to-r from-brand-gold to-yellow-500">
+			<div class="max-w-screen-xl px-4 mx-auto text-center">
+				<h2 class="text-3xl font-bold text-white mb-4">¿Listo para tu Casa Container?</h2>
+				<p class="text-xl text-yellow-100 mb-8 max-w-2xl mx-auto">
+					Descubre cómo podemos hacer realidad tu proyecto de vivienda sostenible.
+					Contacta con nosotros para una consulta gratuita.
+				</p>
+				<div class="flex flex-col sm:flex-row gap-4 justify-center">
+					<a href="#contacto" class="inline-flex items-center justify-center px-8 py-4 text-base font-medium text-center text-white rounded-lg bg-brand-blue hover:bg-blue-600 transition-colors">
+						Solicitar Presupuesto Gratuito
+						<svg class="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20">
+							<path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+						</svg>
+					</a>
+					<a href="/" class="inline-flex items-center justify-center px-8 py-4 text-base font-medium text-center text-white border-2 border-white rounded-lg hover:bg-white hover:text-brand-gold transition-colors">
+						Ver Nuestros Proyectos
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+</Layout>
